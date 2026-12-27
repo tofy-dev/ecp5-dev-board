@@ -1,0 +1,5 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "LFE5U-25F") (type "KiCad") (uri "${KIPRJMOD}/lib/LFE5U-25F-7BG256I.kicad_sym") (options "") (descr ""))
+	(lib (name "TLV62569PDDCR") (type "KiCad") (uri "${KIPRJMOD}/lib/TLV62569PDDCR") (options "") (descr ""))
+)
