@@ -1,0 +1,174 @@
+{
+  "slug": "pgb1010603nr",
+  "version": "0.2.1",
+  "type": "component",
+  "description": "Littelfuse ESD And Surge Protection (TVS/ESD), 0603. Pinout cross-checked by two models against the datasheet, KiCad symbol/footprint/3D.",
+  "tags": [
+    "component",
+    "circuit protection",
+    "pgb1010603nr",
+    "factory-2.0.0",
+    "extractor-text"
+  ],
+  "dependencies": {},
+  "hero": {
+    "type": "image",
+    "path": "docs/hero.png"
+  },
+  "files": [
+    "page.json",
+    "README.md",
+    "pgb1010603nr.kicad_sym",
+    "pgb1010603nr.kicad_mod",
+    "pgb1010603nr.glb",
+    "pgb1010603nr.step",
+    "pgb1010603nr.lbr",
+    "docs/hero.png",
+    "docs/pgb1010603nr-datasheet.pdf",
+    "viewers/symbol.html",
+    "viewers/footprint.html",
+    "pgb1010603nr-hero.glb",
+    "pgb1010603nr-hero.overlay.json",
+    "pgb1010603nr-etched.step"
+  ],
+  "component": {
+    "mpn": "PGB1010603NR",
+    "manufacturer": "Littelfuse",
+    "package": "0603",
+    "pin_count": 2,
+    "category": "Circuit Protection",
+    "subcategory": "ESD And Surge Protection (TVS/ESD)",
+    "datasheet": "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588883954640293888",
+    "parts": {
+      "symbol": "pgb1010603nr.kicad_sym",
+      "footprint": "pgb1010603nr.kicad_mod",
+      "model_3d": "pgb1010603nr-hero.glb",
+      "model_3d_plain": "pgb1010603nr.glb",
+      "model_3d_step": "pgb1010603nr-etched.step",
+      "model_3d_step_plain": "pgb1010603nr.step",
+      "lbr": "pgb1010603nr.lbr"
+    },
+    "distributor_links": {
+      "lcsc": "C10677",
+      "digikey": "F3591TR-ND",
+      "mouser": "576-PGB1010603NR"
+    },
+    "distributor_check": {
+      "checked_at": "2026-10-08T17:04:02Z",
+      "source": "Component Ocean /api/assign-pns",
+      "digikey": {
+        "pn": "F3591TR-ND",
+        "status": "found",
+        "lifecycle": "Active"
+      },
+      "mouser": {
+        "pn": "576-PGB1010603NR",
+        "status": "found"
+      }
+    },
+    "pins": [
+      {
+        "number": "1",
+        "name": "1",
+        "type": "passive",
+        "description": "One of two bi-directional terminals of the polymer ESD suppressor, which is connected from the signal/data line to ground and is rated 24 VDC maximum for the PGB1010603."
+      },
+      {
+        "number": "2",
+        "name": "2",
+        "type": "passive",
+        "description": "The second bi-directional terminal of the polymer ESD suppressor, which is connected from the signal/data line to ground and is rated 24 VDC maximum for the PGB1010603."
+      }
+    ],
+    "provenance": {
+      "extractor": "extract_pins 0.3",
+      "factory_chain": {
+        "factory": "2.0.0",
+        "extractor": "extract_pins 0.3",
+        "primary_model": "claude-haiku-5-5",
+        "primary_mode": "text",
+        "consensus_model": "claude-sonnet-5-5",
+        "consensus": "agreed",
+        "guards": "pin_guards 0.1: passed",
+        "guard_notes": [
+          "extractor flagged: The datasheet gives no pin names or functions for the 0603 device. It shows only an equivalent circu; The datasheet does not assign a signal or ground role to either terminal. Because the device is bi-d; The output schema has no field for electrical specs, so the headline ratings are not in the structur"
+        ],
+        "pages_sent": 4,
+        "cost_usd": 0.035,
+        "at": "2026-10-08T17:03:32"
+      },
+      "datasheet": {
+        "url": "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588883954640293888",
+        "pages": 4,
+        "sha256": "229d75ec657e1059",
+        "source_tier": "lcsc"
+      },
+      "cad": "KiCad official (CC-BY-SA 4.0)",
+      "pins": {
+        "total": 2,
+        "described": 2,
+        "cites_pages": true,
+        "refuses_to_fabricate": true
+      }
+    },
+    "viewers": {
+      "symbol": "viewers/symbol.html",
+      "footprint": "viewers/footprint.html"
+    },
+    "models_3d": [
+      {
+        "file": "pgb1010603nr.step",
+        "role": "plain",
+        "up": "Z",
+        "units": "mm",
+        "origin": "footprint origin = pad-pattern centre",
+        "seat": "z = 0",
+        "extents_mm": [
+          1.6,
+          0.87,
+          0.66
+        ],
+        "zmin_mm": -0.0,
+        "centre_offset_mm": 0.0,
+        "footprint_binding": "identity",
+        "sha256": "b6c3db4577543309a6fc7af7bc65e6ca9d773b00c75ad23026795f850c77df21",
+        "checked": "2026-10-08",
+        "checked_by": "factory/step_pose.py (Z-up, origin, seat, binding)"
+      },
+      {
+        "file": "pgb1010603nr-etched.step",
+        "role": "eda",
+        "up": "Z",
+        "units": "mm",
+        "origin": "footprint origin = pad-pattern centre",
+        "seat": "z = 0",
+        "extents_mm": [
+          1.6,
+          0.87,
+          0.66
+        ],
+        "zmin_mm": -0.0,
+        "centre_offset_mm": 0.0,
+        "footprint_binding": "identity",
+        "sha256": "29ea80de94a3cf199845163b16f0e8e96cc829d44658a4d635403c9a98666f0b",
+        "checked": "2026-11-18",
+        "checked_by": "factory/step_pose.py (Z-up, origin, seat, binding)"
+      }
+    ]
+  },
+  "title": "PGB1010603NR",
+  "brief": "Littelfuse ESD And Surge Protection (TVS/ESD), 0603. Pinout cross-checked by two models against the datasheet, KiCad symbol/footprint/3D.",
+  "metadata": {
+    "specs": {
+      "Manufacturer": "Littelfuse",
+      "Package": "0603",
+      "Category": "Circuit Protection",
+      "Pins": "2"
+    }
+  },
+  "discovery_triggers": [
+    "pgb1010603nr"
+  ],
+  "discovery_pitch": "PGB1010603NR (Littelfuse) component page: datasheet pinout, KiCad symbol, footprint and 3D.",
+  "visibility": "public"
+}

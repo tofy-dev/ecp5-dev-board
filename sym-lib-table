@@ -2,4 +2,6 @@
 	(version 7)
 	(lib (name "LFE5U-25F") (type "KiCad") (uri "${KIPRJMOD}/lib/LFE5U-25F-7BG256I.kicad_sym") (options "") (descr ""))
 	(lib (name "TLV62569PDDCR") (type "KiCad") (uri "${KIPRJMOD}/lib/TLV62569PDDCR/TLV62569PDDCR.kicad_sym") (options "") (descr ""))
+	(lib (name "PGB1010603NR") (type "KiCad") (uri "${KIPRJMOD}/lib/pgb1010603nr/pgb1010603nr.kicad_sym") (options "") (descr ""))
+	(lib (name "EG4208") (type "KiCad") (uri "${KIPRJMOD}/lib/EG4208/EG4208.kicad_sym") (options "") (descr ""))
 )

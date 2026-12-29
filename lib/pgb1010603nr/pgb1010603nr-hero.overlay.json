@@ -1,0 +1,131 @@
+{
+ "spec": "adom-hero 1.4",
+ "mpn": "PGB1010603NR",
+ "kind": "component + footprint reference art",
+ "board_use": false,
+ "plane_z_mm": -0.02,
+ "units": "metre",
+ "upAxis": "Z",
+ "layers": {
+  "pad_outlines": {
+   "material": "Footprint pads - teal dashed outlines - 50 percent opacity",
+   "rgba": [
+    0.0,
+    0.902,
+    0.863,
+    0.5
+   ],
+   "pads": 2,
+   "span_mm": 2.45,
+   "dash_mm": 0.12,
+   "gap_mm": 0.072,
+   "pad_stroke_mm": 0.03
+  },
+  "silkscreen": {
+   "material": "Silkscreen reference lines - 30 percent opacity",
+   "rgba": [
+    0.92,
+    0.96,
+    1.0,
+    0.3
+   ],
+   "footprint_items": 3,
+   "pin1": null
+  },
+  "signal_names": {
+   "material": "Signal names - 50 percent opacity",
+   "rgba": [
+    0.92,
+    0.96,
+    1.0,
+    0.5
+   ],
+   "font": "DejaVu Sans Mono",
+   "labels": 2,
+   "sides": "top + mirrored underside (single-sided)",
+   "omitted": null,
+   "fallback_to_pad_number": 2
+  }
+ },
+ "align": {
+  "ok": true,
+  "board_underside": true,
+  "board_on_its_holes": null,
+  "electrical_pads_without_contact": [],
+  "mounting_pads_left_out": [],
+  "centre_offset_mm": 0.0,
+  "over_pads": true,
+  "tolerance_mm": 0.25,
+  "orientation_flipped": false,
+  "contacts_bbox_mm": [
+   -0.8,
+   0.8,
+   -0.435,
+   0.435
+  ],
+  "pads_bbox_mm": [
+   -1.225,
+   1.225,
+   -0.475,
+   0.475
+  ],
+  "seating_z_mm": -0.0
+ },
+ "sources": {
+  "glb": "pgb1010603nr-etched.glb",
+  "glb_sha256": "12b241b5313c156660588948a1dc63ac670601e87303f44abe42b9d5e74e9107",
+  "footprint": "pgb1010603nr.kicad_mod",
+  "footprint_sha256": "39dc7dadb1fd32fbf3d0ae6c732a47a01b962ec93871de8e8aeea776975d1438",
+  "pins": "page.json component.pins",
+  "pins_sha256": "f89b6cef1dd40bf094bc57ef23dc246a408922a81bfac75b8bc341584ea4e214"
+ },
+ "generator": "factory/hero_glb.py",
+ "labels": [
+  {
+   "pad": "1",
+   "text": "1",
+   "x": -1.695,
+   "y": 0.0,
+   "align": "right",
+   "vertical": false,
+   "h": 0.6
+  },
+  {
+   "pad": "2",
+   "text": "2",
+   "x": 1.375,
+   "y": 0.0,
+   "align": "left",
+   "vertical": false,
+   "h": 0.6
+  }
+ ],
+ "pads": [
+  {
+   "number": "1",
+   "shape": "roundrect",
+   "center_mm": [
+    -0.7875,
+    0.0
+   ],
+   "size_mm": [
+    0.875,
+    0.95
+   ],
+   "rot": 0.0
+  },
+  {
+   "number": "2",
+   "shape": "roundrect",
+   "center_mm": [
+    0.7875,
+    0.0
+   ],
+   "size_mm": [
+    0.875,
+    0.95
+   ],
+   "rot": 0.0
+  }
+ ]
+}
