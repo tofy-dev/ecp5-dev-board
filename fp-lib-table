@@ -4,4 +4,5 @@
 	(lib (name "TLV62569PDDCR") (type "KiCad") (uri "${KIPRJMOD}/lib/TLV62569PDDCR") (options "") (descr ""))
 	(lib (name "PGB1010603NR") (type "KiCad") (uri "${KIPRJMOD}/lib/pgb1010603nr") (options "") (descr ""))
 	(lib (name "EG4208") (type "KiCad") (uri "${KIPRJMOD}/lib/EG4208") (options "") (descr ""))
+	(lib (name "K3-2268P") (type "KiCad") (uri "${KIPRJMOD}/lib/K3-2268P/K3-2268P.pretty") (options "") (descr ""))
 )

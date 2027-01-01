@@ -3,4 +3,5 @@
 	(lib (name "ECP5") (type "KiCad") (uri "${KIPRJMOD}/lib/ECP5.pretty") (options "") (descr ""))
 	(lib (name "TLV62569PDDCR") (type "KiCad") (uri "${KIPRJMOD}/lib/TLV62569PDDCR") (options "") (descr ""))
 	(lib (name "PGB1010603NR") (type "KiCad") (uri "${KIPRJMOD}/lib/pgb1010603nr") (options "") (descr ""))
+	(lib (name "EG4208") (type "KiCad") (uri "${KIPRJMOD}/lib/EG4208") (options "") (descr ""))
 )
